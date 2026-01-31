@@ -1,0 +1,16 @@
+{
+  "name": "lab2_mocha_test",
+  "version": "1.0.0",
+  "description": "COMP 3133 Lab 2 - Mocha Testing",
+  "main": "calculator.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "Jen Henry",
+  "license": "ISC",
+  "devDependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0"
+  }
+}
